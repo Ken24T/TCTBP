@@ -240,3 +240,7 @@ Begin is governed by the additive `.github/TCTBP_BEGIN.json` project profile and
 any different branch and every saved-work remote handover retain exact approval.
 The common Begin entry supersedes legacy composite resume/ticket instructions
 for Begin only; other workflows and project-specific guards remain in force.
+
+## Licence
+
+Original material owned by Ken Boyle in this revision is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party material keeps its own terms.
